@@ -2,9 +2,7 @@
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  margin: 0 auto;
-  width: 100%;
-  max-width: 1334px;
+  .container ();
 
   &__section-title {
     margin: 0 auto 150px;
@@ -13,10 +11,39 @@
   &__events-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 120px 58px;
+    gap: 115px 58px;
+
+    @media @bw1660 {
+      gap: 90px 40px;
+    }
+
+    @media @bw11020 {
+      gap: 90px 30px;
+    }
+
+    @media @bw650 {
+      gap: 60px 0;
+    }
+
+    @media @bw65 {
+      justify-content: center;
+    }
   }
 
   &__event-card {
     width: calc(33.333% - 40px);
+
+    @media @bw1660 {
+      width: calc(33.333% - 26.666px);
+    }
+
+    @media @bw11020 {
+      width: calc(33.333% - 15px);
+    }
+
+    @media @bw650 {
+      max-width: 450px;
+      width: 100%;
+    }
   }
 }
