@@ -10,9 +10,23 @@
       <a class="header__nav-link" href="#">Блог</a>
       <a class="header__nav-link" href="#">О нас</a>
       <a class="header__nav-link" href="#">Контакты</a>
+      <div class="header__nav-user">
+        <a class="header__nav-user-link" href="#">Александр С.</a>
+        <a class="header__nav-logout" href="#">
+          <svg class="header__logo-img" width="24" height="24">
+            <use xlink:href="assets/icons/symbols.svg#logout"/>
+          </svg>
+        </a>
+      </div>
     </nav>
     <div class="header__right-block">
-      <a href="#" class="button button--outline header__login">Войти</a>
+      <a href="#" class="header__button"
+        >Войти
+        <svg class="header__user-icon" width="24" height="24">
+          <use xlink:href="assets/icons/symbols.svg#user" />
+        </svg>
+      </a>
+      <button type="button" class="header__nav-toggle"></button>
     </div>
   </div>
 </header>
