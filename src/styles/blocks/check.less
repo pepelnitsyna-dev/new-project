@@ -10,6 +10,26 @@
   color: @black;
   cursor: pointer;
 
+  &--red {
+    .check {
+      &__mark {
+        border-color: @red;
+      }
+      &__input {
+        &:checked {
+          & ~ .check__mark {
+            background-color: @red;
+          }
+        }
+      }
+    }
+  }
+
+  &--disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
   &__input {
     .is-hidden();
     &:checked {
