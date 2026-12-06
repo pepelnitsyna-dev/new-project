@@ -1,0 +1,229 @@
+.reserve {
+  display: grid;
+  grid-gap: 65px 11%;
+  /*grid-template-columns: 405px calc(89% - 405px); */
+  grid-template-areas:
+    "checks scheme"
+    "order legend";
+  width: 100%;
+
+  @media @bw1340 {
+    grid-template-columns: 340px 1fr;
+    gap: 65px 6.5%;
+  }
+
+  @media @bw1020 {
+    gap: 60px;
+    grid-template-columns: 1fr 390px;
+    grid-template-areas:
+      "scheme scheme"
+      "checks legend"
+      "checks order";
+  }
+
+  @media @bw768 {
+    grid-template-columns: 100%;
+    grid-template-areas:
+      "scheme"
+      "legend"
+      "checks"
+      "order";
+  }
+
+  &__checkbox {
+    grid-area: checks;
+  }
+
+  &__order {
+    grid-area: order;
+  }
+
+  &__scheme {
+    grid-area: scheme;
+  }
+
+  &__legend {
+    grid-area: legend;
+  }
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+
+  @media @bw768 {
+    align-items: flex-start;
+  }
+
+  &__title,
+  &__text {
+    margin-bottom: 0 !important;
+  }
+
+  &__title {
+    &--wrap {
+      margin-top: 40px !important;
+    }
+  }
+
+  &__text {
+    font-weight: 400;
+    font-size: 14px;
+    padding-left: 34px;
+
+    &--square {
+      position: relative;
+      &::before {
+        content: "";
+        display: block;
+        position: absolute;
+        top: -2px;
+        left: 0;
+        bottom: 0;
+        width: 24px;
+        height: 24px;
+        background-color: @red;
+      }
+
+      &-black {
+        &::before {
+          background-color: @black;
+        }
+      }
+    }
+
+    &--circle {
+      position: relative;
+      &::before {
+        content: "";
+        display: block;
+        position: absolute;
+        top: -2px;
+        left: 0;
+        bottom: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: @black-disabled;
+      }
+    }
+
+    &--circle-double {
+      position: relative;
+      &::before {
+        content: "";
+        display: block;
+        position: absolute;
+        top: -2px;
+        left: -10px;
+        bottom: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: transparent;
+        border: 1px solid @black;
+        z-index: -1;
+      }
+
+      &::after {
+        content: "";
+        display: block;
+        position: absolute;
+        top: -2px;
+        left: 0;
+        bottom: 0;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: transparent;
+        border: 1px solid @red;
+        z-index: 1;
+      }
+    }
+  }
+}
+
+.checkbox {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.order {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &-text {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.375;
+
+      &--bold {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 1.38;
+      }
+    }
+  }
+
+  &__total {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+    margin-top: 26px;
+
+    &-text {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+  }
+
+  &__action {
+    display: block;
+    width: 100%;
+    margin-top: 54px;
+  }
+
+  &__button {
+    width: 100%;
+  }
+}
+
+.scheme {
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 780px;
+    gap: 40px;
+  }
+
+  &__title {
+    max-width: 162px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    line-height: 1.375;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 400px;
+    max-width: 780px;
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- <html lang="ru" class="show-event-popup"> -->
+<html lang="ru">
+  @@include('blocks/head.html')
+  <body class="body">
+    @@include('blocks/header.html')
+    <main class="main">
+      <div class="home">
+        @@include('sections/hero.html', {"class": "home__hero"})
+        @@include('sections/about.html', {"class": "home__about"})
+        @@include('sections/events.html', {"class": "home__events"})
+        @@include('sections/blog.html', {"class": "home__blog"})
+        @@include('sections/contacts.html', {"class": "home__contacts"})
+      </div>
+    </main>
+    @@include('blocks/footer.html') @@include('blocks/event-pp.html')
+  </body>
+</html>
