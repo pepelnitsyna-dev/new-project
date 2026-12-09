@@ -45,4 +45,23 @@
       text-decoration-color: @red-hover;
     }
   }
+
+  &--primary {
+    background-color: @red;
+    border-color: @red;
+    color: @white;
+
+    &:hover,
+    &:active {
+      background-color: @red-hover;
+      border-color: @red-hover;
+    }
+  }
+
+  &--outline {
+    &:hover,
+    &:active {
+      background-color: @black;
+    }
+  }
 }
