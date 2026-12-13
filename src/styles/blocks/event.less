@@ -1,6 +1,14 @@
 .event {
   padding: 40px 0 150px;
 
+  &__title {
+    text-align: center;
+    font-weight: 500 !important;
+    font-size: 70px !important;
+    line-height: 1.28;
+    font-family: @font_Lora !important;
+  }
+
   &__hero {
     margin-bottom: 20px;
   }
@@ -11,5 +19,35 @@
 
   &__reserve {
     margin-top: 80px;
+  }
+
+  &__info {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+}
+
+.card-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+
+  &__image {
+    display: block;
+  }
+
+  &__text {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.19;
+    margin: 11px 0 !important;
+    font-family: @font_MAK;
+
+    &--time {
+      font-weight: 300;
+      font-size: 30px;
+      line-height: 1.2;
+    }
   }
 }

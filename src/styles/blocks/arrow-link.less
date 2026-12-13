@@ -1,0 +1,29 @@
+.arrow-link {
+  &__link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    text-decoration: none;
+
+    &:hover {
+      .arrow-link__text,
+      .arrow-link__arrow {
+        color: @red;
+        text-decoration-color: @red;
+      }
+    }
+  }
+
+  &__text {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 1.375;
+    color: @black;
+    transition: color 0.2s;
+  }
+
+  &__arrow {
+    transition: color 0.2s;
+  }
+}

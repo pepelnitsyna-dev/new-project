@@ -1,0 +1,46 @@
+<section class="events-section @@class">
+  <div class="events-section__container">
+    <h2 class="section-title events-section__section-title">Мероприятия</h2>
+    <div class="events-section__cards listing__events-list">
+      <!--prettier-ignore-->
+      @@loop('../blocks/event-card.html', [
+              {
+                "class": "listing__event-card",
+                "img": "assets/images/events/nirvana.png",
+                "img_webp": "assets/images/events/nirvana.webp",
+                "img_tablet": "assets/images/events/nirvana-tablet.png",
+                "img_tablet_webp": "assets/images/events/nirvana-tablet.webp",
+                "alt": "nirvana",
+                "title": "Собираемся и слушаем альбом Nirvana. Nirvana",
+                "description": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
+                "time": "07.12.2026 | начало 18.00",
+                "datetime": "2026-12-07T18:00"
+              },
+              {
+                "class": "listing__event-card",
+                "img": "assets/images/events/podcast.png",
+                "img_webp": "assets/images/events/podcast.webp",
+                "img_tablet": "assets/images/events/podcast-tablet.png",
+                "img_tablet_webp": "assets/images/events/podcast-tablet.webp",
+                "alt": "podcast",
+                "title": "Есть тема, нужно обсудить с HowStuffWorks",
+                "description": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
+                "time": "14.12.2026 | начало 18.30",
+                "datetime": "2026-12-14T18:30"
+              },
+              {
+                "class": "listing__event-card",
+                "img": "assets/images/events/evening.png",
+                "img_webp": "assets/images/events/evening.webp",
+                "img_tablet": "assets/images/events/evening-tablet.png",
+                "img_tablet_webp": "assets/images/events/evening-tablet.webp",
+                "alt": "sade",
+                "title": "Вечер | The Best of Sade",
+                "description": "Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.",
+                "time": "16.12.2026 | начало 18.00",
+                "datetime": "2026-12-16T18:00"
+              }
+            ])
+    </div>
+  </div>
+</section>
